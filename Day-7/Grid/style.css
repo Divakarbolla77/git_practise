@@ -1,0 +1,11 @@
+.container{
+    display:grid;
+    border: 3px solid red;
+    grid-template-columns: 1fr 2fr 1fr;
+}
+.box{
+    border: 2px solid black;
+    padding:.5em;
+    margin: 1em;
+    min-height: 100px;
+}

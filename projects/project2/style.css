@@ -1,0 +1,45 @@
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    padding:0;
+    box-sizing: border-box;
+}
+.navbar
+{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:1em;
+}
+.navbar a{
+    text-decoration: none;
+    color:black;
+    border:solid;
+    padding:.5em 2em
+    margin:0 1em;
+}
+.image
+{
+    height:80vh;
+    text-align:center;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    background: black url("https://www.w3schools.com/w3images/architect.jpg") center/cover;
+}
+.image h1{
+    color:white;
+}
+.Projects h2
+{
+    margin: 2em 0;
+}
+.boxes
+{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:1em;
+}
+.boxes img{
+    width:100%;
+}

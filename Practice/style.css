@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+.navbar
+{
+    background:lime;
+    padding-right:15px ;
+    padding-left: 15px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    height: 30px;
+    
+}
+.navdiv{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo a{
+    color: white;
+    font-size:25px;
+    font-weight: 600px;
+}
+li{
+    list-style: none;
+    display: inline-block;
+}
+li a{
+    color:white;
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 25px;
+
+}
+button{
+    border-radius: 10px;
+    background-color: black;
+    padding: .5px;
+    margin-left: 10px;
+    width: 90px;
+}
+button a{
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+}
+.image{
+    padding: 10px;
+      display: grid;
+    grid-template-columns: repeat(4,1fr);
+     margin-top: 90px;
+     gap: 5px;
+}
+.image img
+{
+    width: 300px;
+    height: 350px;
+    padding: .5em;
+   
+  
+
+}
+.head
+{
+    background: url(/Practice/images/IMG_20231117_113026.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}

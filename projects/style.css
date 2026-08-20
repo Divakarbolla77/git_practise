@@ -1,0 +1,20 @@
+.im1
+{
+   margin: 0;
+      padding: 0;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-image: url("https://www.thegef.org/sites/default/files/styles/banner_image/public/2022-03/forests-1440x655.jpg");
+
+      height: 100vh; 
+      width: 100%;
+}
+body,html{
+    margin: 0px;
+    padding: 0px;
+    height: 100%;
+}
+.im{
+    text-align: center;
+}
